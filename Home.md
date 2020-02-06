@@ -4,8 +4,8 @@ In this wiki you will find more detailed information about each section we cover
 
 If you were looking for the lab guides, those can be found in the main repository:
 
-[Lab 1 Guide](https://github.com/puppetlabs/cs_summit_2020_windows_1/lab1)
-[Lab 2 Guide](https://github.com/puppetlabs/cs_summit_2020_windows_1/lab2)
+* [Lab 1 Guide](https://github.com/puppetlabs/cs_summit_2020_windows_1/lab1)
+* [Lab 2 Guide](https://github.com/puppetlabs/cs_summit_2020_windows_1/lab2)
 
 ***
 
