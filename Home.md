@@ -2,10 +2,10 @@ Welcome to the wiki for the CS Summit 2020 Windows Workshop - Part 1!
 
 In this wiki you will find more detailed information about each section we covered, as well as a PowerShell reference.
 
-If you were looking for the lab guides, those can be found in the main repository:
+## Lab Guides
 
-* [Lab 1 Guide](https://github.com/puppetlabs/cs_summit_2020_windows_1/tree/master/lab1)
-* [Lab 2 Guide](https://github.com/puppetlabs/cs_summit_2020_windows_1/tree/master/lab2)
+* [[Lab 1 Guide|lab1]]
+* [[Lab 2 Guide|lab2]]
 
 ***
 
