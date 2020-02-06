@@ -1,4 +1,4 @@
-[[1. The Basics]]
+[[Home]] -> [[1. The Basics]]
 
 # Navigating Windows
 
