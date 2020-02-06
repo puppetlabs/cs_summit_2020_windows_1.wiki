@@ -1,4 +1,4 @@
-[[1. The Basics]] -> [[Basic Windows Navigation]]
+[[Home]] -> [[1. The Basics]] -> [[Basic Windows Navigation]]
 
 # Run Dialog
 Running programs with the Run Dialog is the fastest way to access what you need. You can think of the Run Dialog as a graphical way to directly execute programs. The Run Dialog is often used for running admin tools because it can directly call `.exe`s and `.msc`s ([[MMC]] snap-ins).
