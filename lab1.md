@@ -1,3 +1,5 @@
+[[Home]] -> [[1. The Basics]]
+
 # GUIDE: Lab 1 - Navigating Windows
 
 In this lab, we will navigate Windows using both [[Windows Search]] and [[the Run Dialog|Run-Dialog]]. We will also explore the common toolset of a Windows systems administrator: [[Control Panel]], [[Microsoft Management Console|MMC]], and [[PowerShell]].
