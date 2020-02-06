@@ -9,9 +9,10 @@ If you were looking for the lab guides, those can be found in the main repositor
 
 ***
 
-Table of Contents
+## Table of Contents
 
-Section 1 - The Basics
-Section 2 - Network Settings and Remote Access
-Section 3 - Local Users and Groups
-Section 4 - Windows Features and Updates
+* Section 1 - The Basics
+* Section 2 - Network Settings and Remote Access
+* Section 3 - Local Users and Groups
+* Section 4 - Windows Features and Updates
+* PowerShell Reference
