@@ -1,5 +1,7 @@
 [[Home]] -> [[PowerShell Reference]]
 
+***
+
 * `Set-ItemProperty` - Used for enabling RDP via PowerShell.
   * Registry path for enabling RDP - `HKLM:\SYSTEM\CurrentControlSet\Control\Terminal Server\`
   * Registry key name - `fDenyTSConnections`
