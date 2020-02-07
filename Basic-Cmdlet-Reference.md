@@ -1,5 +1,7 @@
 [[Home]] -> [[PowerShell Reference]]
 
+***
+
 This reference is used in [[Lab 1 - Navigating Windows|lab1#exercise-3---using-windows-search-find-powershell-and-run-as-administrator]]
 
 * `Get-Help` - Used to print help messages for cmdlets (*nix alias: man)
