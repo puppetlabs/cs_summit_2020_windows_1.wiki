@@ -1,5 +1,7 @@
 [[Home]] -> [[1. The Basics]]
 
+***
+
 # Overview
 The Windows Registry is a primary source of configuration information for the Windows operating system. The Windows Registry is structured as a hierarchical database of one-to-many keys. This means that each key can contain values as well as other keys. This nested structure makes the Windows Registry similar to a file system in terms of navigation.
 
