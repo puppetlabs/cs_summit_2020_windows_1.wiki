@@ -1,5 +1,7 @@
 [[Home]] -> [[1. The Basics]] -> [[Basic Windows Navigation]]
 
+This page is used in [[Lab 1 - Navigating Windows|lab1]]
+
 # Control Panel
 Control Panel houses most of the basic configuration tools for Windows. It is very similar to System Preferences on MacOS. The most commonly used tools in Control Panel are Administrative Tools, Internet Options, Device Manager, and Programs and Features.
 
