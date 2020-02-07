@@ -4,8 +4,6 @@
 
 # Overview: Lab 2 - Managing Local Users and Groups
 
-[[Local Users and Groups Cmdlet Reference]]
-
 ## Exercise 1 - In PowerShell, create a new local user for yourself with a password
 * Remember to use Read-Host -AsSecureString for the password and save the output to a variable
   * Read-Host is a cmdlet that reads input from the terminal. Read-Host is typically used to save user input in a variable.
