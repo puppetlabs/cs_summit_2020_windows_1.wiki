@@ -1,5 +1,7 @@
 [[Home]] -> [[2. Network Settings and Remote Access]] -> [[Network Settings]]
 
+***
+
 # Overview
 The Network and Sharing Center is a GUI utility where you can modify your network and sharing settings. It can be accessed by using [[Windows Search]] and typing `Network and Sharing Center`. From here, you can modify the settings of your network adapters, change your [[Windows sharing settings|Network-Discovery]], and set up new network connections. There is also an option to have Windows troubleshoot network issues for you but it's notoriously unreliable.
 
