@@ -23,7 +23,7 @@ In this lab, we will navigate Windows using both [[Windows Search]] and [[the Ru
 
 ## Exercise 3 - Using Windows Search, find PowerShell and Run as Administrator
 * Using [[Windows Search]], find [[PowerShell]] and right-click the icon. In the context menu, select `Run as Administrator`.
-* Run the cmdlet `Get-Help Get-Help`.
+* Run the cmdlet `Get-Help Get-Help`. This will return the help page for the cmdlet `Get-Help` and is an example of how to use the help provided by PowerShell.
 * List the contents of your current working directory using the cmdlet `Get-ChildItem`.
 * Change your current working directory to the Windows root directory using the cmdlet `Set-Location C:\Windows`.
 * Show your current working directory using the cmdlet `Get-Location`.
