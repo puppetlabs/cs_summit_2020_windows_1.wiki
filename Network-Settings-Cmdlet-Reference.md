@@ -1,3 +1,5 @@
+[[Home]] -> [[PowerShell Reference]]
+
 * `Get-NetAdapter` - Returns a network adapter object.
 * `Restart-NetAdapter` - Restarts a network adapter.
 * `(Get / Set)-NetIPAddress` - Returns / Sets an IP address from / on a network adapter.
