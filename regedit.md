@@ -1,5 +1,7 @@
 [[Home]] -> [[1. The Basics]] -> [[Windows Registry]]
 
+***
+
 # Overview
 
 The Registry Editor (regedit) is a GUI tool for manipulating the [[Windows Registry]]. It can be accessed via [[Windows Search]] or the [[Run Dialog]] (`regedit.exe`).
