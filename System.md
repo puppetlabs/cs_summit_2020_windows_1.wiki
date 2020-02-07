@@ -1,5 +1,7 @@
 [[Home]] -> [[2. Network Settings and Remote Access]] -> [[Network Settings]]
 
+***
+
 # Overview
 The System panel is accessible from the System and Security section of the [[Control Panel]]. The System panel is a wealth of information about you computer and operating system, and it is also where the hostname of the machine can be changed.
 
