@@ -1,5 +1,7 @@
 [[Home]] -> [[PowerShell Reference]]
 
+***
+
 # General PowerShell Syntax
 ## Cmdlet
 A cmdlet is a small program designed to interface with [[PowerShell]], functionally similar to commands in Bash. All cmdlets follow the <verb>-<noun> syntax. The verbs used in PowerShell all come from a [list approved by Microsoft](https://docs.microsoft.com/en-us/powershell/scripting/developer/cmdlet/approved-verbs-for-windows-powershell-commands?view=powershell-7).
