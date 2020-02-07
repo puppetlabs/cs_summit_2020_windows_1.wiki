@@ -1,5 +1,7 @@
 [[Home]] -> [[2. Network Settings and Remote Access]] -> [[Network Settings]]
 
+***
+
 # Network Discovery Overview
 Network Discovery is a feature in newer versions of Windows that allows Windows machines to find and communicate with each other over the same network. Network Discovery is typically used to share files and printers between computers. It uses the [CIFS Browser Protocol](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-brws/d2d83b29-4b62-479e-b427-9b750303387b) to enable this sharing.
 
