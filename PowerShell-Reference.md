@@ -6,8 +6,8 @@ The [[PowerShell]] reference provided here is intended to serve as a reference f
 ## Syntax Reference
 * [[PowerShell Syntax]]
 
-## Class Section Reference
-* [[Section 1 Cmdlet Reference]]
-* [[Section 2 Cmdlet Reference]]
-* [[Section 3 Cmdlet Reference]]
-* [[Section 4 Cmdlet Reference]]
+## Cmdlet Reference
+* [[Basic Cmdlet Reference]]
+* [[Windows Registry Cmdlet Reference]]
+* [[Network Settings and Remote Access Cmdlet Reference]]
+* [[Local Users and Groups Cmdlet Reference]]
