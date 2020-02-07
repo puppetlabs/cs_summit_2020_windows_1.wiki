@@ -2,8 +2,6 @@
 
 # Overview: Lab 1 - Navigating Windows
 
-[[Full lab guide can be found here|lab1]]
-
 ## Exercise 1 - Using Windows Search, find and open Control Panel
 * [[Windows Search]] can be opened by either hitting the Windows key (command on Mac) or by clicking on the magnifying glass in the lower left side of the desktop.
   * The strip at the bottom of the desktop that holds icons is called the Task Bar.
