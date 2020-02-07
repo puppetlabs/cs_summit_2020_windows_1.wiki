@@ -1,3 +1,5 @@
+[[Home]] -> [[PowerShell Reference]]
+
 * `Get-Help` - Used to print help messages for cmdlets (*nix alias: man)
 * `Get-Command` - Lists available commands / cmdlets available in current scope
 * `Get-ChildItem` - Lists files and folders in the current or given folder (*nix alias: ls) 
