@@ -1,6 +1,6 @@
 [[Home]] -> [[1. The Basics]] -> [[Basic Windows Navigation]]
 
-This page is used in [[Lab 1 - Navigating Windows|lab1#exercise-1---using-windows-search-find-and-open-control-panel]]
+This page is used in [[Lab 1 - Navigating Windows|lab1]]
 
 Using the built-in search functionality of Windows is the easiest way to find what you need. Near everything in the Windows operating system is indexed into Windows Search, making it able to search for files, folders, programs, features, and more.
 
