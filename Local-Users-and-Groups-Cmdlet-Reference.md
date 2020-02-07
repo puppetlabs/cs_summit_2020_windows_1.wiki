@@ -1,5 +1,7 @@
 [[Home]] -> [[PowerShell Reference]]
 
+***
+
 * `Get-LocalUser` - Gets a local user via name or SID.
 * `Get-LocalGroup` - Gets a local group via name or SID
 * `New-LocalUser` - Creates a local user account. Requires either the -Password or the -NoPassword parameter
