@@ -1,4 +1,4 @@
-[[Home]] -> [[Lab 1 Guide|lab1]]
+[[Home]] -> [[1. The Basics]] -> [[Lab 1 Guide|lab1]]
 
 # Overview: Lab 1 - Navigating Windows
 
