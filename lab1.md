@@ -24,6 +24,9 @@ The overview for this lab can be found here: [[Lab 1 Overview]]
 * Close MMC.
 
 ## Exercise 3 - Using Windows Search, find PowerShell and Run as Administrator
+
+[[Cmdlet reference|Basic-Cmdlet-Reference]]
+
 * Using [[Windows Search]], find [[PowerShell]] and right-click the icon. In the context menu, select `Run as Administrator`.
 * Run the cmdlet `Get-Help Get-Help`. This will return the help page for the cmdlet `Get-Help` and is an example of how to use the help provided by PowerShell.
 * List the contents of your current working directory using the cmdlet `Get-ChildItem`.
