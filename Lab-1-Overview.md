@@ -1,5 +1,7 @@
 [[Home]] -> [[1. The Basics]] -> [[Lab 1 Guide|lab1]]
 
+***
+
 # Overview: Lab 1 - Navigating Windows
 
 ## Exercise 1 - Using Windows Search, find and open Control Panel
