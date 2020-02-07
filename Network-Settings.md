@@ -11,4 +11,4 @@ When using the GUI, network settings are configured in the [[Network and Sharing
 Windows has a traditional `hosts` file. It is located in the System32 directory which is at `C:\Windows\System32\Drivers\etc\hosts`.
 
 ## Changing the Hostname
-Changing the hostname of a Windows machine is done through the [[System]] panel.
+Changing the hostname of a Windows machine is done through the [[System panel|System]].
