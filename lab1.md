@@ -4,6 +4,8 @@
 
 In this lab, we will navigate Windows using both [[Windows Search]] and [[the Run Dialog|Run-Dialog]]. We will also explore the common toolset for a Windows systems administrator: [[Control Panel]], [[Microsoft Management Console|MMC]], and [[PowerShell]].
 
+The overview for this lab can be found here: [[Lab 2 Overview]]
+
 ## Prereqs
 * Install Microsoft Remote Desktop.
   * OSX - Available on the AppStore
