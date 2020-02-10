@@ -15,3 +15,5 @@ RDP can be enabled in a few ways. The most common way you will see RDP enabled i
 RDP is enabled from the [[System|System#enabling-remote-desktop-protocol-rdp]] window.
 
 ## Enabling RDP with PowerShell
+
+RDP can be enabled via two commands in PowerShell: `Set-ItemProperty` to enabled RDP with a registry key value, and `Enable-NetFirewallRule` to configure RDP port allowances in the Windows firewall. Both commands, along with the parameters needed to enable RDP, [[can be viewed here.|Remote-Access-Cmdlet-Reference]]
