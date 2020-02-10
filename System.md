@@ -14,6 +14,8 @@ To change the hostname, select the `Change settings` link in the `Computer name,
 
 One of the most common way to gain [[Remote Access]] to a Windows machine is to use [[Remote Desktop Protocol (RDP)|Remote-Desktop-Protocol]]. To enable RDP, select `Remote settings` from the System window. This will bring up the Remote tab in the System Properties window. From here, select `Allow remote connections to this computer`.
 
+[[https://github.com/puppetlabs/cs_summit_2020_windows_1/blob/master/img/enable_rdp_system.png|alt="Enable RDP"|height=300px]]
+
 ### Network Level Authentication
 
 You will see that just below `Allow remote connections to this computer` there is a checkbox: `Allow connections only from computers running Remote Desktop with Network Level Authentication (recommended)`. This enforces the use of Network Level Authentication on all RDP sessions to the host machine, which requires that all clients are authenticated before starting the RDP session. Network Level Authentication is a mechanism in place to help ward against RDP-based denial of service and remote code execution attacks and is typically recommended. However, there are some drawbacks as well.
