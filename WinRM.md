@@ -6,10 +6,8 @@
 
 WinRM, or Windows Remote Management, is the Windows implementation of the WS-Management protocol, a Simple Object Access Protocol (SOAP)-based protocol to allow interoperability between hardware and operating systems over the network via API. WinRM is commonly used with the [Windows Management Instrumentation (WMI)](https://docs.microsoft.com/en-us/windows/win32/wmisdk/wmi-start-page) to query the operating system for management information.
 
-WinRM can be enabled via the GUI or with PowerShell
+WinRM is typically installed by default, and this can be verified by running the command `winrm` from [[PowerShell]]. If WinRM is not installed, you can use PowerShell to install it.
 
-## Enabling WinRM with the GUI
+## Installing WinRM with PowerShell
 
-
-
-## Enabling WinRM with PowerShell
+WinRM can be installed using PowerShell via a special command: `Enable-SMremoting.exe -enable`. This command is also in the [[PowerShell reference for remote access.|Remote-Access-Cmdlet-Reference]]
