@@ -10,3 +10,4 @@
   * Example for RDP: `Enable-NetFirewallRule -DisplayGroup “Remote Desktop”`
 * `Configure-SMremoting.exe -enable` - Special cmdlet for enabling WinRM
 * `Enable-PSRemoting` - Enables receiving remote PowerShell
+* `New-PSSession` - Creates a new, persistent PowerShell session
