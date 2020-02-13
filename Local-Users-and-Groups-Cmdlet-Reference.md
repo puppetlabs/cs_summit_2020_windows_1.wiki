@@ -10,4 +10,4 @@
 * `(Add / Remove)-LocalGroupMember` - Add / Remove a local user to a group via group name and user account name or SID
 * `Get-LocalGroupMember` - Returns all members of a specified local group
 
-**NOTE:** Many group names in Windows have spaces in them (Remote Desktop Users). When referencing these groups by name in PowerShell, you must surround the name in quotes (‘Remote Desktop Users’ or “Remote Desktop Users”). 
+**NOTE:** Many group names in Windows have spaces in them (Remote Desktop Users). When referencing these groups by name in PowerShell, you must surround the name in quotes (‘Remote Desktop Users’ or “Remote Desktop Users”).
