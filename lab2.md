@@ -16,6 +16,7 @@ The overview for this lab can be found here: [[Lab 2 Overview]]
 ## Exercise 1 - Creating a New Local User in Powershell
 
 [[Cmdlet Reference|Local-Users-and-Groups-Cmdlet-Reference]]
+
 [[PowerShell Syntax Reference|PowerShell-Syntax]]
 
 * Create a varible called `$pass` to hold the output of `Read-Host -AsSecureString`
@@ -26,10 +27,11 @@ The overview for this lab can be found here: [[Lab 2 Overview]]
   * Users require either the `-Password` or `-NoPassword` parameter. Use the `-Password` parameter with the 
 * Saving the output of a cmdlet to a variable is just like creating any other variable. The syntax is `$myUser = <cmdlet>`
 * Type `$myUser` into your terminal. You'll see some output in a table. This output shows the user objects properties.
-* In PowerShell, you can [[manipulate properties of specific objects using the Select-Object cmdlet.|PowerShell-Syntax#Working-with-Objects]]
+* In PowerShell, you can [[manipulate properties of specific objects using the Select-Object cmdlet.|PowerShell-Syntax#Using-Select-Object-to-Work-with-Properties]]
   * There are two ways to specify which object you want to manipulate with `Select-Object`: using the `-InputObject` parameter or using the PowerShell pipeline.
   * To output a specific property of an object, use `Select-Object` with the parameter `-ExpandProperty <property name>`.
-* Using `Select-Object -InputObject $myUser` and the `-ExpandProperty` parameter, output the `Name` property of your user
+* Using the [[user's `Name` property|PowerShell-Syntax#Properties]], output your user's name.
+* Using `Select-Object -InputObject $myUser` and the `-Property` parameter, output the `Name` property object of your user
 
 ### Exercise 1 Example
 
@@ -42,35 +44,33 @@ Name           Enabled Description
 ----           ------- -----------
 awesome_heston True
 
-
-PS C:\> Remove-LocalUser -Name "awesome_heston"
-PS C:\> $pass = Read-Host -AsSecureString
-*************
-PS C:\> $myUser = New-LocalUser -Name "awesome_heston" -Password $pass
-PS C:\> $myUser
-
-Name           Enabled Description
-----           ------- -----------
-awesome_heston True
-
-
-PS C:\> Select-Object -InputObject $myUser -ExpandProperty Name
+PS C:\> $myUser.Name
 awesome_heston
+PS C:\> Select-Object -InputObject $myUser -Property Name
+
+Name
+----
+awesome_heston
+
 ```
 
 ## Exercise 2 - Creating a New Local Group in PowerShell
 
 * Use the `New-LocalGroup` cmdlet to create a new local group named "Awesome People Only" and save the new group to a variable called `$myGroup`
   * Remember, group names with spaces should be quoted
-* We want to show the name of this group using `Select-Object`, but this time we'll use the [[PowerShell Pipeline|PowerShell-Syntax#Working-with-Objects]] instead of the `-InputObject` parameter
+* We want to show the name of this group using `Select-Object`, but this time we'll use the [[PowerShell Pipeline|PowerShell-Syntax#The-PowerShell-Pipeline]] instead of the `-InputObject` parameter
   * Using the PowerShell pipeline is easy. Passing a variable down the pipeline to `Select-Object` looks like this: `$myGroup | Select-Object`
   * Whenever you want to "pipe" something to another cmdlet, use the pipe symbol: `|`
+* Once again expand the name property of `$myGroup`, but pipe the output to `Write-Host -ForegroundColor "red"`
+  * This will print "Awesome People Only" to your terminal in red letters
 
 ### Exercise 2 Example
 
 ```powershell
 PS C:\> $myGroup = New-LocalGroup -Name "Awesome People Only"
 PS C:\> $myGroup | Select-Object -ExpandProperty Name
+Awesome People Only
+PS C:\> $myGroup | Select-Object -ExpandProperty Name | Write-Host -ForegroundColor "red"
 Awesome People Only
 ```
 
@@ -98,9 +98,9 @@ PS C:\> ForEach ($group in $allGroups) {
 * Using a `ForEach` loop, iterate through the members of the `Administrators` group and test if your user is a member of `Administrators`
 * Iterating through the output of the `Get-LocalGroupMember` cmdlet is as easy as `ForEach ($member in $(Get-LocalGroupMember -Group <group name>)) { ... }`
   * Remeber that you can treat the output of a cmdlet like a variable if you add a dollar sign and parentheses around the cmdlet: `$(<cmdlet>)`
-  * Since everything is an object in PowerShell, and the property of the `Get-LocalGroupMember` object we want to iterate through is `Name`, we will [[pipe the Get-LocalGroupMember object to the Select-Object cmdlet| PowerShell-Syntax#Working-with-Objects]] and expand the property `Name`
+  * Since everything is an object in PowerShell, and the property of the `Get-LocalGroupMember` object we want to iterate through is `Name`, we will [[pipe the Get-LocalGroupMember object to the Select-Object cmdlet| PowerShell-Syntax#The-PowerShell-Pipeline]] and expand the property `Name`
 * To check if your user is a member of the group, we will use an [[if statement|PowerShell-Syntax#If-ElseIf-Else-Statements]] inside the `ForEach` loop
-  * In the `if` statement, we will [[use a method|PowerShell-Syntax#Working-with-Objects]] of the `String` type, `.Contains()` to check for your user's name
+  * In the `if` statement, we will [[use a method|PowerShell-Syntax#Methods]] of the `String` type, `.Contains()` to check for your user's name
     * The `.Contains()` method outputs either `True` or `False`
     * The method `.Contains()` is called like this `"my string".Contains("string")` which would evaluate to `True`
 * If the user is found in one of the name strings of the group members, we'll print `I found myself!`
