@@ -4,9 +4,7 @@
 
 # Guide: Lab 2 - Managing Local Users and Groups
 
-In this lab, we will create a new local user, a new local group, and add that user to several groups all using [[PowerShell]]. Although this lab will be prescriptive, the [[PowerShell Reference]] could come in handy, specifically the [[Local Users and Groups Cmdlet Reference]].
-
-The overview for this lab can be found here: [[Lab 2 Overview]]
+In this lab, we will create a new local user, a new local group, and add that user to several groups all using [[PowerShell]]. Although this lab will be prescriptive, the [[PowerShell Reference]] could come in handy, specifically the [[Local Users and Groups Cmdlet Reference]] and the [[PowerShell Syntax Reference|PowerShell-Reference]].
 
 ## Prereqs
 
@@ -68,8 +66,6 @@ awesome_heston
 
 ```powershell
 PS C:\> $myGroup = New-LocalGroup -Name "Awesome People Only"
-PS C:\> $myGroup | Select-Object -ExpandProperty Name
-Awesome People Only
 PS C:\> $myGroup | Select-Object -ExpandProperty Name | Write-Host -ForegroundColor "red"
 Awesome People Only
 ```

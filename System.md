@@ -3,9 +3,11 @@
 ***
 
 # Overview
+
 The System panel is accessible from the System and Security section of the [[Control Panel]]. The System panel is a wealth of information about you computer and operating system, and it is also where the hostname of the machine can be changed.
 
 ## Changing a Windows Hostname
+
 To change the hostname, select the `Change settings` link in the `Computer name, domain, and workgroup settings` section. When you are changing a Windows hostname, do not use a Fully Qualified Domain Name (FQDN) as domain suffixes are configured separately from hostnames.
 
 [[https://github.com/puppetlabs/cs_summit_2020_windows_1/blob/master/img/system_panel.png|alt="System"|height=300px]]
@@ -29,5 +31,3 @@ You will see that just below `Allow remote connections to this computer` there i
   * When Network Level Authentication is enabled, clients must be running Windows XP SP3 or later and the host must be running Windows Vista / Server 2008 or later.
 
 You can [read more about Network Level Authentication here.](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/cc732713(v=ws.11)?redirectedfrom=MSDN)
-
-
