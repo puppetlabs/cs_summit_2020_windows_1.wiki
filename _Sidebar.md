@@ -1,4 +1,5 @@
 * [Home](https://github.com/puppetlabs/cs_summit_2020_windows_1/wiki)
+* [PowerShell Reference](https://github.com/puppetlabs/cs_summit_2020_windows_1/wiki/PowerShell-Reference)
 * [1. The Basics](https://github.com/puppetlabs/cs_summit_2020_windows_1/wiki/1.-The-Basics)
   * [Basic Windows Navigation](https://github.com/puppetlabs/cs_summit_2020_windows_1/wiki/Basic-Windows-Navigation)
   * [PowerShell](https://github.com/puppetlabs/cs_summit_2020_windows_1/wiki/PowerShell)

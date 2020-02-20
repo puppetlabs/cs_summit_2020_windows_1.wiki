@@ -4,7 +4,7 @@
 
 # GUIDE: Lab 1 - Navigating Windows
 
-In this lab, we will navigate Windows using both [[Windows Search]] and [[the Run Dialog|Run-Dialog]]. We will also explore the common toolset for a Windows systems administrator: [[Control Panel]], [[Microsoft Management Console|MMC]], and [[PowerShell]].
+In this lab, we will navigate Windows using both [[Windows Search|Basic-Windows-Navigation#Windows-Search]] and [[the Run Dialog|Basic-Windows-Navigation#Run-Dialog]]. We will also explore the common toolset for a Windows systems administrator: [[Control Panel||Basic-Windows-Navigation#Control-Panel]], [[Microsoft Management Console||Basic-Windows-Navigation#MMC]], and [[PowerShell]].
 
 ## Prereqs
 
@@ -15,13 +15,13 @@ In this lab, we will navigate Windows using both [[Windows Search]] and [[the Ru
 
 ## Exercise 1 - Using Windows Search, find and open Control Panel
 
-* [[Windows Search]] can be opened by either hitting the Windows key (command on Mac) or by clicking on the magnifying glass in the lower left side of the desktop.
+* [[Windows Search|Basic-Windows-Navigation#Windows-Search]] can be opened by either hitting the Windows key (command on Mac) or by clicking on the magnifying glass in the lower left side of the desktop.
 * Briefly browse through some of the options in [[Control Panel]].
 * Close Control Panel.
 
 ## Exercise 2 - Using the Run Dialog, open Microsoft Management Console
 
-* The [[Run Dialog]] can be opened using the hotkey `win + r`. To open [[MMC]], type `mmc.exe` in the run dialog.
+* The [[Run Dialog|Basic-Windows-Navigation#Run-Dialog]] can be opened using the hotkey `win + r`. To open [[MMC|Basic-Windows-Navigation#MMC]], type `mmc.exe` in the run dialog.
 * Add the Event Viewer snap-in. This can be done using the hotkey `ctrl + m` or going to `File -> Add/Remove Snap-in`.
 * Briefly browse through some of the Event Logs.
 * Close MMC.
@@ -32,7 +32,7 @@ In this lab, we will navigate Windows using both [[Windows Search]] and [[the Ru
 
 [[PowerShell Syntax Reference|PowerShell-Syntax]]
 
-* Using [[Windows Search]], find [[PowerShell]] and right-click the icon. In the context menu, select `Run as Administrator`.
+* Using Windows Search, find [[PowerShell]] and right-click the icon. In the context menu, select `Run as Administrator`.
 * Run the cmdlet `Get-Help Get-Help`. This will return the help page for the cmdlet `Get-Help` and is an example of how to use the help provided by PowerShell.
 * List the contents of your current working directory using the cmdlet `Get-ChildItem`.
 * Change your current working directory to the Windows root directory using the cmdlet `Set-Location C:\Windows`.

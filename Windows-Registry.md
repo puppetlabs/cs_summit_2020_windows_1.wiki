@@ -26,6 +26,6 @@ All key values are statically typed and there are many data types available for 
 
 ## regedit
 
-The Registry Editor (regedit) is a GUI tool for manipulating the [[Windows Registry]]. It can be accessed via [[Windows Search]] or the [[Run Dialog]] (`regedit.exe`). Accessing `regedit` requires administrative privileges. There is also a fair ammount of risk involved with changing registry settings, so `regedit` should be used with care.
+The Registry Editor (regedit) is a GUI tool for manipulating the [[Windows Registry]]. It can be accessed via [[Windows Search|Basic-Windows-Navigation#Windows-Search]] or the [[Run Dialog|Basic-Windows-Navigation#Run-Dialog]] (`regedit.exe`). Accessing `regedit` requires administrative privileges. There is also a fair ammount of risk involved with changing registry settings, so `regedit` should be used with care.
 
 [[https://github.com/puppetlabs/cs_summit_2020_windows_1/blob/master/img/regedit.png|alt="regedit"|height=375px]]
