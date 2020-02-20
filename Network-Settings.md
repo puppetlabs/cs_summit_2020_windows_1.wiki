@@ -4,7 +4,7 @@
 
 # Configuring Network Settings
 
-*PowerShell** [[Network Settings Cmdlet Reference]]
+**PowerShell** [[Network Settings Cmdlet Reference]]
 
 In Windows, network settings can be configured via the GUI or with [[PowerShell]]. Most of these settings are similar to the network settings available in *nix, and those that differ are related to Microsoft features such as [[Network Discovery]].
 
