@@ -4,6 +4,8 @@
 
 # Overview
 
+**PowerShell** [[Windows Registry Cmdlet Reference]]
+
 The Windows Registry is a primary source of configuration information for the Windows operating system. The Windows Registry is structured as a hierarchical database of one-to-many keys. This means that each key can contain values as well as other keys. This nested structure makes the Windows Registry similar to a file system in terms of navigation.
 
 Keys and values in the Windows Registry can be managed either via the GUI with `regedit` or with [[PowerShell]].
@@ -26,6 +28,6 @@ All key values are statically typed and there are many data types available for 
 
 ## regedit
 
-The Registry Editor (regedit) is a GUI tool for manipulating the [[Windows Registry]]. It can be accessed via [[Windows Search|Basic-Windows-Navigation#Windows-Search]] or the [[Run Dialog|Basic-Windows-Navigation#Run-Dialog]] (`regedit.exe`). Accessing `regedit` requires administrative privileges. There is also a fair ammount of risk involved with changing registry settings, so `regedit` should be used with care.
+The Registry Editor (regedit) is a GUI tool for manipulating the Windows Registry. It can be accessed via [[Windows Search|Basic-Windows-Navigation#Windows-Search]] or the [[Run Dialog|Basic-Windows-Navigation#Run-Dialog]] (`regedit.exe`). Accessing `regedit` requires administrative privileges. There is also a fair ammount of risk involved with changing registry settings, so `regedit` should be used with care.
 
 [[https://github.com/puppetlabs/cs_summit_2020_windows_1/blob/master/img/regedit.png|alt="regedit"|height=375px]]
