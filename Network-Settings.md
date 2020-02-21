@@ -52,7 +52,7 @@ Changing the hostname of a Windows machine is done through the System Panel.
 
 ## System Panel
 
-The System panel is accessible from the System and Security section of the [[Control Panel]]. The System panel is a wealth of information about you computer and operating system, and it is also where the hostname of the machine can be changed.
+The System panel is accessible from the System and Security section of the [[Control Panel|Basic-Windows-Navigation#Control-Panel]]. The System panel is a wealth of information about you computer and operating system, and it is also where the hostname of the machine can be changed.
 
 ### Changing a Windows Hostname
 

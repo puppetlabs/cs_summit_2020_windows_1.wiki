@@ -4,7 +4,7 @@
 
 # GUIDE: Lab 1 - Navigating Windows
 
-In this lab, we will navigate Windows using both [[Windows Search|Basic-Windows-Navigation#Windows-Search]] and [[the Run Dialog|Basic-Windows-Navigation#Run-Dialog]]. We will also explore the common toolset for a Windows systems administrator: [[Control Panel||Basic-Windows-Navigation#Control-Panel]], [[Microsoft Management Console||Basic-Windows-Navigation#MMC]], and [[PowerShell]].
+In this lab, we will navigate Windows using both [[Windows Search|Basic-Windows-Navigation#Windows-Search]] and [[the Run Dialog|Basic-Windows-Navigation#Run-Dialog]]. We will also explore the common toolset for a Windows systems administrator: [[Control Panel|Basic-Windows-Navigation#control-panel]], [[Microsoft Management Console|Basic-Windows-Navigation#mmc]], and [[PowerShell]].
 
 ## Prereqs
 
@@ -16,7 +16,7 @@ In this lab, we will navigate Windows using both [[Windows Search|Basic-Windows-
 ## Exercise 1 - Using Windows Search, find and open Control Panel
 
 * [[Windows Search|Basic-Windows-Navigation#Windows-Search]] can be opened by either hitting the Windows key (command on Mac) or by clicking on the magnifying glass in the lower left side of the desktop.
-* Briefly browse through some of the options in [[Control Panel]].
+* Briefly browse through some of the options in [[Control Panel|Basic-Windows-Navigation#Control-Panel]].
 * Close Control Panel.
 
 ## Exercise 2 - Using the Run Dialog, open Microsoft Management Console

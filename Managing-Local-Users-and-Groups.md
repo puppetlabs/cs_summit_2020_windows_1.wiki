@@ -34,14 +34,14 @@ The *Administrators* group gives members of this group full administrative contr
 
 ## Remote Desktop Users
 
-The *Remote Desktop Users* groups allows members to use [[Remote Desktop Protocol]] to access the local system remotely, as long as remote access is allowed in the machine's configurations.
+The *Remote Desktop Users* groups allows members to use [[Remote Desktop Protocol|Remote-Access#Remote-Desktop-Protocol]] to access the local system remotely, as long as remote access is allowed in the machine's configurations.
 
 ## Remote Management Users
 
-The *Remote Management Users* group allows members to use [[WinRM]] and similar protocols to access [Windows Management Instrumentation (WMI)](https://docs.microsoft.com/en-us/windows/win32/wmisdk/wmi-start-page) resources remotely.
+The *Remote Management Users* group allows members to use [[WinRM|Remote-Access#WinRM]] and similar protocols to access [Windows Management Instrumentation (WMI)](https://docs.microsoft.com/en-us/windows/win32/wmisdk/wmi-start-page) resources remotely.
 
 # Local Users and Groups Manager
 
-Local Users and Groups Manager is a GUI tool for managing local user accounts and groups. It can be accessed using the [[Run Dialog]] and typing `lusrmgr.msc`. In Local Users and Groups Manager, you can create, delete, and modify user accounts and groups, as well as view all properties of the user account or group.
+Local Users and Groups Manager is a GUI tool for managing local user accounts and groups. It can be accessed using the [[Run Dialog|Basic-Windows-Navigation#Run-Dialog]] and typing `lusrmgr.msc`. In Local Users and Groups Manager, you can create, delete, and modify user accounts and groups, as well as view all properties of the user account or group.
 
 [[https://github.com/puppetlabs/cs_summit_2020_windows_1/blob/master/img/lusrmgr.png|alt="Local Users and Groups Manager"|height=300px]]

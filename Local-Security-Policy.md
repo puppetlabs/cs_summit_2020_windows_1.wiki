@@ -4,7 +4,7 @@
 
 # Overview
 
-Local Security Policy is a GUI tool that is used for configuring security settings on the local machine. These security settings can influence local users, local groups, and the local machine itself. Local Security Policy is can be launched using the [[Run Dialog]] and typing `secpol.msc`.
+Local Security Policy is a GUI tool that is used for configuring security settings on the local machine. These security settings can influence local users, local groups, and the local machine itself. Local Security Policy is can be launched using the [[Run Dialog|Basic-Windows-Navigation#Run-Dialog]] and typing `secpol.msc`.
 
 [[https://github.com/puppetlabs/cs_summit_2020_windows_1/blob/master/img/secpol.png|alt="Local Security Policy"|height=300px]]
 
