@@ -7,7 +7,7 @@
 * [Lab 1 Guide](https://github.com/puppetlabs/cs_summit_2020_windows_1/wiki/lab1)
 * [2. Network Settings and Remote Access](https://github.com/puppetlabs/cs_summit_2020_windows_1/wiki/2.-Network-Settings-and-Remote-Access)
   * [Network Settings](https://github.com/puppetlabs/cs_summit_2020_windows_1/wiki/Network-Settings)
-  * [Remote Access](https://github.com/puppetlabs/cs_summit_2020_windows_1/wiki/../../../../../Remote-Access.md)
+  * [Remote Access](https://github.com/puppetlabs/cs_summit_2020_windows_1/wiki/Remote-Access)
 * [3. Local Users and Groups](https://github.com/puppetlabs/cs_summit_2020_windows_1/wiki/3.-Local-Users-and-Groups)
   * [Managing Local Users and Groups](https://github.com/puppetlabs/cs_summit_2020_windows_1/wiki/Managing-Local-Users-and-Groups)
   * [Local Security Policy](https://github.com/puppetlabs/cs_summit_2020_windows_1/wiki/Local-Security-Policy)
