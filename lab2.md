@@ -22,7 +22,7 @@ In this lab, we will create a new local user, a new local group, and add that us
   * The password must adhear to the Windows complexity standards. `P@ssword123!!` is an example of a dummy password that will work.
   * This user will be deleted at the end of this lab, so don't stress too much over having a secure password.
 * Use the `New-LocalUser` cmdlet to create a user named `awesome_<your first name>` and save the user to a variable called `$myUser`.
-  * Users require either the `-Password` or `-NoPassword` parameter. Use the `-Password` parameter with the 
+  * Users require either the `-Password` or `-NoPassword` parameter. Use the `-Password` parameter with the `New-LocalUser` cmdlet.
 * Saving the output of a cmdlet to a variable is just like creating any other variable. The syntax is `$myUser = <cmdlet>`
 * Type `$myUser` into your terminal. You'll see some output in a table. This output shows the user objects properties.
 * In PowerShell, you can [[manipulate properties of specific objects using the Select-Object cmdlet.|PowerShell-Syntax#Using-Select-Object-to-Work-with-Properties]]
