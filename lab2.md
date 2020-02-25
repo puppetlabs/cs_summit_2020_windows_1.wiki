@@ -36,7 +36,7 @@ In this lab, we will create a new local user, a new local group, and add that us
 ```powershell
 PS C:\> $pass = Read-Host -AsSecureString
 *************
-PS C:\> New-LocalUser -Name "awesome_heston" -Password $pass
+PS C:\> $myUser = New-LocalUser -Name "awesome_heston" -Password $pass
 
 Name           Enabled Description
 ----           ------- -----------
